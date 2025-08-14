@@ -8,6 +8,8 @@ For code-related issues, please contact Hanzhe Liang (email: lianghanzhe2023@ema
 
 For paper-related questions, please contact Haoquan Lu (email: 2200271072@email.szu.edu.cn).
 
+😊If this research helped you, please give it a ⭐.
+
 ![Pipeline](docs/pipeline.png)
 
 ## 1. Quick Start
