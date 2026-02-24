@@ -712,6 +712,9 @@ class ContinuaLineArttention(nn.Module):
                 output = output.permute(1, 0, 2)
                 self.S = S_new.detach()
         else:
+            if self.S is None:
+                vTphik = torch.einsum("bnd, bnm -> bdm", value, phi_k)
+                self.S = vTphik.detach()
             output = torch.einsum("bdm, bnm -> bnd", self.S, phi_q)
             output = output.permute(1, 0, 2)
 
